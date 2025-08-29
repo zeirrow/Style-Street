@@ -1,9 +1,8 @@
-import React from "react";
+import { Link } from "react-router-dom";
 import Layout from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import { useProducts } from "@/contexts/ProductContext";
 import ProductGrid from "@/components/products/ProductGrid";
-import { Link } from "react-router-dom";
 import heroImage from "/hero-image-zeirrow.png";
 import SmoothWrapper from "@/components/ui/SmoothWrapper";
 
@@ -65,7 +64,7 @@ const Index = () => {
         <div className="container mx-auto px-4">
           <h2 className="section-title text-center">Shop by Category</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-            <SmoothWrapper duration={1} delay={0.5}>
+            <SmoothWrapper duration={1} delay={0.1}>
               <Link to="/category/men" className="group">
                 <div className="relative rounded-lg overflow-hidden transition-all duration-300 hover:shadow-xl">
                   <img
@@ -79,7 +78,7 @@ const Index = () => {
                 </div>
               </Link>
             </SmoothWrapper>
-            <SmoothWrapper duration={2} delay={0.5}>
+            <SmoothWrapper duration={2} delay={0.3}>
               <Link to="/category/women" className="group">
                 <div className="relative rounded-lg overflow-hidden transition-all duration-300 hover:shadow-xl">
                   <img
@@ -144,7 +143,7 @@ const Index = () => {
         <div className="container mx-auto px-4">
           <h2 className="section-title text-center">How It Works</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
-            <div className="text-center p-6">
+            <SmoothWrapper duration={1} delay={0.1} className="text-center p-6">
               <div className="w-16 h-16 bg-brand-purple rounded-full flex items-center justify-center text-white text-xl font-bold mx-auto mb-4">
                 1
               </div>
@@ -153,8 +152,8 @@ const Index = () => {
                 Browse our collection, select your items, and place your order
                 online.
               </p>
-            </div>
-            <div className="text-center p-6">
+            </SmoothWrapper>
+            <SmoothWrapper duration={2} delay={0.3} className="text-center p-6">
               <div className="w-16 h-16 bg-brand-purple rounded-full flex items-center justify-center text-white text-xl font-bold mx-auto mb-4">
                 2
               </div>
@@ -163,8 +162,8 @@ const Index = () => {
                 We'll deliver your order to your doorstep within 1-3 business
                 days.
               </p>
-            </div>
-            <div className="text-center p-6">
+            </SmoothWrapper>
+            <SmoothWrapper duration={3} delay={0.5} className="text-center p-6">
               <div className="w-16 h-16 bg-brand-purple rounded-full flex items-center justify-center text-white text-xl font-bold mx-auto mb-4">
                 3
               </div>
@@ -172,7 +171,7 @@ const Index = () => {
               <p className="text-gray-600">
                 Check your items upon delivery and pay only if you're satisfied.
               </p>
-            </div>
+            </SmoothWrapper>
           </div>
         </div>
       </section>
